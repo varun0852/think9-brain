@@ -1,0 +1,26 @@
+Think9 Procurement Decision Record
+
+Brand: Brand A
+Date: March 14, 2026
+Decision Type: Vendor Selection
+
+The procurement team evaluated three packaging vendors for Brand A's
+new product launch.
+
+Vendor X offered the lowest unit price but required a minimum order
+quantity of 50,000 units and had an estimated lead time of 45 days.
+
+Vendor Y offered a slightly higher unit price but required only 20,000
+units and had an estimated lead time of 21 days.
+
+Vendor Z had similar pricing to Vendor Y but required a 35-day lead time.
+
+The team selected Vendor Y.
+
+The primary reasons were the lower minimum order quantity and shorter
+lead time. The team considered these factors more important than the
+small difference in unit price because Brand A was still validating
+initial market demand.
+
+Decision Owner: Procurement Team
+Status: Final
