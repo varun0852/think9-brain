@@ -213,7 +213,7 @@ The response includes the supporting source documents.
 
 ### 1. Clone the repository
 
-    git clone (https://github.com/varun0852/think9-brain.git)
+    git clone https://github.com/varun0852/think9-brain.git
     cd think9-brain
 
 ### 2. Create a virtual environment
